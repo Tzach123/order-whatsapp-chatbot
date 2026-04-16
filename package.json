@@ -1,0 +1,27 @@
+{
+  "name": "order-whatsapp-chatbot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsx bot.ts",
+    "dev": "tsx bot.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc.9",
+    "natural": "^8.1.0",
+    "qrcode-terminal": "^0.12.0",
+    "string-similarity": "^4.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^25.1.0",
+    "@types/qrcode-terminal": "^0.12.2",
+    "@types/string-similarity": "^4.0.2",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
